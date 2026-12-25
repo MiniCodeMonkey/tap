@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Geocodio/yak/main/schemas/config.schema.json
+version: 1
+description: 'Markdown-based presentations for developers, with beautiful defaults and live code execution.'
+ci: github_actions
